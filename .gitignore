@@ -1,0 +1,36 @@
+# Data: not versioned (licensing and size)
+data/
+*.zip
+*.tar.gz
+
+# Checkpoints and exported models: store on Drive or in a release, not in Git
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.safetensors
+
+# Raw outputs (summary tables in results/ are committed by hand)
+results/raw/
+outputs/
+*.npy
+*.npz
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# System and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets: never commit
+.env
+*.key
+*token*
