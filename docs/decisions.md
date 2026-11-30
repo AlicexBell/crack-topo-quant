@@ -78,4 +78,10 @@ No test-set results exist yet for any entry below.
 - **Decided:** before freezing the validation split, check train and test for near-duplicates;
   duplicate groups stay in the same subset.
 - **Outcome:** [to record after the check].
+- **Before results:** yes.
+
+## 2026-11-30: scope v0.5 alignment, dataset audit, and near-duplicate check
+
+- **Decided:** Align preregistration to Project Charter v0.5: DeepCrack only (MDMCS and 1-bit regime removed from main scope), primary target L_i = max(0, clDice_FP32 - clDice_INT8) with |ΔclDice| secondary, and primary predictor JSD (with KL as sensitivity analysis).
+- **Dataset & Near-Duplicate Outcome:** Verified 300 training pairs (544x384) and 237 test pairs (544x384 and 384x544) from Kaggle DeepCrack (CC BY 4.0), binary masks {0, 255}, 0 corrupted/empty masks. 64-bit dHash check (Hamming <= 4) found 0 within-train near-duplicates and 0 train-vs-test overlaps. Frozen splits generated in `data/splits/` (`deepcrack_train_v1.csv`: 270, `deepcrack_val_v1.csv`: 30 with seed 42, `deepcrack_calib_150.csv`: 150 with seed 0, `deepcrack_test.csv`: 237).
 - **Before results:** yes.

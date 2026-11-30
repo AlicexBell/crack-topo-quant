@@ -1,0 +1,29 @@
+experiment_name: "segformer_b0_fp32"
+seed: 0
+
+data:
+  train_csv: "data/splits/deepcrack_train_v1.csv"
+  val_csv: "data/splits/deepcrack_val_v1.csv"
+  test_csv: "data/splits/deepcrack_test.csv"
+  image_size: [384, 384]   # [H, W] divisible by 32
+  num_workers: 2
+
+model:
+  architecture: "segformer"
+  pretrained_name: "nvidia/mit-b0"
+  in_channels: 3
+  classes: 2
+
+training:
+  epochs: 60
+  batch_size: 8
+  learning_rate: 0.0001
+  weight_decay: 0.0001
+  optimizer: "adamw"
+  scheduler: "cosine"
+  loss: "bce_dice"         # CrossEntropy + Dice loss for imbalanced thin cracks
+  early_stopping_patience: 15
+
+output:
+  checkpoint_dir: "checkpoints/segformer_b0"
+  results_dir: "results/segformer_b0"
