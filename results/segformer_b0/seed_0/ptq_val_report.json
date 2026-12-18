@@ -1,0 +1,42 @@
+{
+  "verification": {
+    "model": "segformer_b0_fp32",
+    "seed": 0,
+    "num_images": 20,
+    "max_abs_logit_diff": 1.0907649993896484e-05,
+    "passes_1e4_tolerance": true,
+    "argmax_agreement_ratio": 1.0,
+    "argmax_100_percent_match": true
+  },
+  "model_sizes": {
+    "fp32_mb": 14.46,
+    "fp16_mb": 14.46,
+    "int8_mb": 4.22
+  },
+  "validation_metrics": {
+    "fp32_onnx": {
+      "mean_iou": 0.6705536098282985,
+      "mean_dice": 0.7941663593424974,
+      "mean_cldice": 0.8753254392556686,
+      "mean_abs_comp_diff": 3.966666666666667,
+      "mean_jsd_vs_fp32": 1.0326073007019558e-10,
+      "mean_kl_vs_fp32": 4.1303798141645064e-10
+    },
+    "fp16_onnx": {
+      "mean_iou": 0.6704249980603515,
+      "mean_dice": 0.7940657417712905,
+      "mean_cldice": 0.8752908661208277,
+      "mean_abs_comp_diff": 3.966666666666667,
+      "mean_jsd_vs_fp32": 4.024389716480447e-09,
+      "mean_kl_vs_fp32": 1.6099476166350882e-08
+    },
+    "int8_onnx": {
+      "mean_iou": 0.6653686581170075,
+      "mean_dice": 0.7899790213151245,
+      "mean_cldice": 0.8703555562282043,
+      "mean_abs_comp_diff": 4.033333333333333,
+      "mean_jsd_vs_fp32": 0.000137398022061199,
+      "mean_kl_vs_fp32": 0.0006035640988218438
+    }
+  }
+}

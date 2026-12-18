@@ -1,0 +1,46 @@
+{
+  "unet_mobilenetv3": {
+    "max_abs_logit_diff": 4.589557647705078e-06,
+    "passes_1e4_tolerance": true,
+    "argmax_all_pixels_match": true,
+    "fp16_output_shape": [
+      1,
+      2,
+      384,
+      384
+    ],
+    "int8_output_shape": [
+      1,
+      2,
+      384,
+      384
+    ],
+    "sizes_mb": {
+      "fp32": 0.52,
+      "fp16": 13.21,
+      "int8": 6.86
+    }
+  },
+  "segformer_b0": {
+    "max_abs_logit_diff": 4.246830940246582e-07,
+    "passes_1e4_tolerance": true,
+    "argmax_all_pixels_match": false,
+    "fp16_output_shape": [
+      1,
+      2,
+      384,
+      384
+    ],
+    "int8_output_shape": [
+      1,
+      2,
+      384,
+      384
+    ],
+    "sizes_mb": {
+      "fp32": 0.11,
+      "fp16": 7.17,
+      "int8": 3.89
+    }
+  }
+}

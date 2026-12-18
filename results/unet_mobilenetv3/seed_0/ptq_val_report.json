@@ -1,0 +1,42 @@
+{
+  "verification": {
+    "model": "unet_mobilenetv3_fp32",
+    "seed": 0,
+    "num_images": 20,
+    "max_abs_logit_diff": 4.887580871582031e-05,
+    "passes_1e4_tolerance": true,
+    "argmax_agreement_ratio": 1.0,
+    "argmax_100_percent_match": true
+  },
+  "model_sizes": {
+    "fp32_mb": 25.77,
+    "fp16_mb": 25.77,
+    "int8_mb": 6.69
+  },
+  "validation_metrics": {
+    "fp32_onnx": {
+      "mean_iou": 0.7277280737304657,
+      "mean_dice": 0.8375347677283319,
+      "mean_cldice": 0.9041979461198878,
+      "mean_abs_comp_diff": 2.966666666666667,
+      "mean_jsd_vs_fp32": 1.1425578367212146e-08,
+      "mean_kl_vs_fp32": 4.569518852672244e-08
+    },
+    "fp16_onnx": {
+      "mean_iou": 0.7275146294854599,
+      "mean_dice": 0.8373602810540407,
+      "mean_cldice": 0.9044578779545065,
+      "mean_abs_comp_diff": 2.966666666666667,
+      "mean_jsd_vs_fp32": 1.291990855200353e-07,
+      "mean_kl_vs_fp32": 5.079636761775207e-07
+    },
+    "int8_onnx": {
+      "mean_iou": 0.38762508252419614,
+      "mean_dice": 0.5204367965531478,
+      "mean_cldice": 0.5942251930176167,
+      "mean_abs_comp_diff": 13.033333333333333,
+      "mean_jsd_vs_fp32": 0.008279500067081134,
+      "mean_kl_vs_fp32": 0.08074518182308658
+    }
+  }
+}

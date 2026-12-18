@@ -1,0 +1,20 @@
+{
+  "unet": {
+    "model": "unet_mobilenetv3_fp32",
+    "seed": 0,
+    "num_images": 20,
+    "max_abs_logit_diff": 4.887580871582031e-05,
+    "passes_1e4_tolerance": true,
+    "argmax_agreement_ratio": 1.0,
+    "argmax_100_percent_match": true
+  },
+  "segformer": {
+    "model": "segformer_b0_fp32",
+    "seed": 0,
+    "num_images": 20,
+    "max_abs_logit_diff": 1.0907649993896484e-05,
+    "passes_1e4_tolerance": true,
+    "argmax_agreement_ratio": 1.0,
+    "argmax_100_percent_match": true
+  }
+}

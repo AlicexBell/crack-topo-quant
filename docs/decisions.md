@@ -85,3 +85,9 @@ No test-set results exist yet for any entry below.
 - **Decided:** Align preregistration to Project Charter v0.5: DeepCrack only (MDMCS and 1-bit regime removed from main scope), primary target L_i = max(0, clDice_FP32 - clDice_INT8) with |ΔclDice| secondary, and primary predictor JSD (with KL as sensitivity analysis).
 - **Dataset & Near-Duplicate Outcome:** Verified 300 training pairs (544x384) and 237 test pairs (544x384 and 384x544) from Kaggle DeepCrack (CC BY 4.0), binary masks {0, 255}, 0 corrupted/empty masks. 64-bit dHash check (Hamming <= 4) found 0 within-train near-duplicates and 0 train-vs-test overlaps. Frozen splits generated in `data/splits/` (`deepcrack_train_v1.csv`: 270, `deepcrack_val_v1.csv`: 30 with seed 42, `deepcrack_calib_150.csv`: 150 with seed 0, `deepcrack_test.csv`: 237).
 - **Before results:** yes.
+
+## 2026-11-30: preregistration v0.5 and configuration freeze commit
+
+- **Decided:** Froze `docs/preregistration.md` (v0.5), `configs/unet.yaml`, `configs/segformer.yaml`, and the verified pipeline code at Git commit `95240be` prior to starting epoch 1 of FP32 training.
+- **Reason:** Ensure all hyperparameters, dataset splits, and evaluation criteria are immutably recorded before seeing any training or test results.
+- **Before results:** yes.
